@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | NAILIFY</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        ELEGANCE AT YOUR FINGERTIPS | WELCOME TO NAILIFY
+    </div>
+
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            NAILIFY<span>.</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="collections.html">Collections</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-icons">
+            <a href="cart.html">Cart 🛍</a>
+        </div>
+
+    </header>
+
+
+    <!-- Cart Banner -->
+    <section class="shop-banner">
+
+        <p>YOUR FAVOURITE FINDS</p>
+
+        <h1>Shopping Cart</h1>
+
+        <span>
+            Your selected nail designs are waiting for you.
+        </span>
+
+    </section>
+
+
+    <!-- Cart Section -->
+    <section class="section cart-section">
+
+        <div class="cart-container">
+
+            <!-- Cart Items -->
+            <div class="cart-items-area">
+
+                <h2>Your Items</h2>
+
+                <div id="cartItems">
+
+                    <!-- Cart products will appear here from script.js -->
+
+                </div>
+
+                <a href="shop.html" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+
+            </div>
+
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">Rs. 0</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span id="cartDelivery">Calculated at checkout</span>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <strong id="cartTotal">Rs. 0</strong>
+                </div>
+
+                <button
+                    class="btn checkout-btn"
+                    id="checkoutBtn">
+
+                    PROCEED TO CHECKOUT
+
+                </button>
+
+                <p class="cart-note">
+                    ✦ Thank you for shopping with NAILIFY.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>NAILIFY<span>.</span></h2>
+
+                <p>
+                    Your nails, your style, your elegance.
+                    Discover the beauty of press-on nails.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="collections.html">Collections</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Customer Care</h3>
+
+                <a href="contact.html">Contact Us</a>
+                <a href="cart.html">Shopping Cart</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                Designed &amp; Created by Disha | © 2026 NAILIFY
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
